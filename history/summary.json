@@ -34,7 +34,7 @@
     "timeMonth": 24,
     "timeYear": 24,
     "dailyMinutesDown": {
-      "2026-12-16": 610,
+      "2026-12-16": 626,
       "2026-12-15": 1440,
       "2026-12-14": 1440,
       "2026-12-13": 1440,
@@ -231,18 +231,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.health.gov.pg.ico",
     "slug": "png-health",
     "status": "down",
-    "uptime": "99.43%",
-    "uptimeDay": "72.95%",
-    "uptimeWeek": "96.14%",
-    "uptimeMonth": "99.11%",
-    "uptimeYear": "99.43%",
+    "uptime": "99.41%",
+    "uptimeDay": "71.81%",
+    "uptimeWeek": "95.97%",
+    "uptimeMonth": "99.07%",
+    "uptimeYear": "99.41%",
     "time": 364,
     "timeDay": 326,
     "timeWeek": 399,
     "timeMonth": 360,
     "timeYear": 364,
     "dailyMinutesDown": {
-      "2026-12-16": 390
+      "2026-12-16": 406
     }
   },
   {
@@ -773,11 +773,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.airniugini.com.pg.ico",
     "slug": "png-air-niugini",
     "status": "down",
-    "uptime": "94.65%",
-    "uptimeDay": "53.32%",
-    "uptimeWeek": "63.76%",
-    "uptimeMonth": "91.66%",
-    "uptimeYear": "94.65%",
+    "uptime": "94.63%",
+    "uptimeDay": "52.19%",
+    "uptimeWeek": "63.60%",
+    "uptimeMonth": "91.62%",
+    "uptimeYear": "94.63%",
     "time": 236,
     "timeDay": 800,
     "timeWeek": 817,
@@ -788,7 +788,7 @@
       "2026-12-12": 811,
       "2026-12-14": 652,
       "2026-12-13": 1440,
-      "2026-12-16": 223,
+      "2026-12-16": 239,
       "2026-12-15": 449
     }
   },
@@ -800,7 +800,7 @@
     "status": "up",
     "uptime": "97.70%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "97.60%",
+    "uptimeWeek": "97.76%",
     "uptimeMonth": "97.52%",
     "uptimeYear": "97.70%",
     "time": 1192,
