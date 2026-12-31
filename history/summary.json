@@ -34,7 +34,7 @@
     "timeMonth": 24,
     "timeYear": 24,
     "dailyMinutesDown": {
-      "2026-12-31": 226,
+      "2026-12-31": 242,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -134,7 +134,7 @@
     "time": 446,
     "timeDay": 444,
     "timeWeek": 411,
-    "timeMonth": 439,
+    "timeMonth": 433,
     "timeYear": 446,
     "dailyMinutesDown": {}
   },
@@ -173,7 +173,7 @@
     "uptime": "88.10%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "96.31%",
-    "uptimeMonth": "87.39%",
+    "uptimeMonth": "87.42%",
     "uptimeYear": "88.10%",
     "time": 1880,
     "timeDay": 329,
@@ -220,7 +220,7 @@
     "time": 218,
     "timeDay": 190,
     "timeWeek": 253,
-    "timeMonth": 268,
+    "timeMonth": 269,
     "timeYear": 218,
     "dailyMinutesDown": {}
   },
@@ -238,7 +238,7 @@
     "time": 184,
     "timeDay": 113,
     "timeWeek": 142,
-    "timeMonth": 159,
+    "timeMonth": 160,
     "timeYear": 184,
     "dailyMinutesDown": {}
   },
@@ -256,7 +256,7 @@
     "time": 445,
     "timeDay": 312,
     "timeWeek": 421,
-    "timeMonth": 533,
+    "timeMonth": 541,
     "timeYear": 445,
     "dailyMinutesDown": {
       "2026-12-16": 671
@@ -276,7 +276,7 @@
     "time": 678,
     "timeDay": 507,
     "timeWeek": 520,
-    "timeMonth": 629,
+    "timeMonth": 632,
     "timeYear": 678,
     "dailyMinutesDown": {
       "2026-10-30": 1275,
@@ -304,7 +304,7 @@
     "time": 859,
     "timeDay": 695,
     "timeWeek": 725,
-    "timeMonth": 827,
+    "timeMonth": 834,
     "timeYear": 859,
     "dailyMinutesDown": {
       "2026-11-10": 407
@@ -324,7 +324,7 @@
     "time": 667,
     "timeDay": 633,
     "timeWeek": 637,
-    "timeMonth": 673,
+    "timeMonth": 671,
     "timeYear": 667,
     "dailyMinutesDown": {}
   },
@@ -342,7 +342,7 @@
     "time": 78,
     "timeDay": 20,
     "timeWeek": 41,
-    "timeMonth": 130,
+    "timeMonth": 132,
     "timeYear": 78,
     "dailyMinutesDown": {}
   },
@@ -360,7 +360,7 @@
     "time": 167,
     "timeDay": 129,
     "timeWeek": 111,
-    "timeMonth": 196,
+    "timeMonth": 199,
     "timeYear": 167,
     "dailyMinutesDown": {
       "2026-12-26": 169,
@@ -381,7 +381,7 @@
     "time": 229,
     "timeDay": 132,
     "timeWeek": 105,
-    "timeMonth": 307,
+    "timeMonth": 314,
     "timeYear": 229,
     "dailyMinutesDown": {
       "2026-12-26": 169,
@@ -402,7 +402,7 @@
     "time": 472,
     "timeDay": 993,
     "timeWeek": 312,
-    "timeMonth": 585,
+    "timeMonth": 580,
     "timeYear": 472,
     "dailyMinutesDown": {}
   },
@@ -420,7 +420,7 @@
     "time": 605,
     "timeDay": 263,
     "timeWeek": 302,
-    "timeMonth": 603,
+    "timeMonth": 597,
     "timeYear": 605,
     "dailyMinutesDown": {}
   },
@@ -438,7 +438,7 @@
     "time": 641,
     "timeDay": 866,
     "timeWeek": 914,
-    "timeMonth": 643,
+    "timeMonth": 650,
     "timeYear": 641,
     "dailyMinutesDown": {}
   },
@@ -456,7 +456,7 @@
     "time": 542,
     "timeDay": 426,
     "timeWeek": 481,
-    "timeMonth": 468,
+    "timeMonth": 454,
     "timeYear": 542,
     "dailyMinutesDown": {}
   },
@@ -474,7 +474,7 @@
     "time": 568,
     "timeDay": 276,
     "timeWeek": 379,
-    "timeMonth": 630,
+    "timeMonth": 622,
     "timeYear": 568,
     "dailyMinutesDown": {
       "2026-11-14": 262
@@ -486,19 +486,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/corporate.kinabank.com.pg.ico",
     "slug": "png-kina-corporate-admin",
     "status": "down",
-    "uptime": "93.77%",
+    "uptime": "93.76%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "47.33%",
-    "uptimeMonth": "87.88%",
-    "uptimeYear": "93.77%",
+    "uptimeWeek": "47.17%",
+    "uptimeMonth": "87.84%",
+    "uptimeYear": "93.76%",
     "time": 497,
     "timeDay": 46,
     "timeWeek": 133,
-    "timeMonth": 477,
+    "timeMonth": 466,
     "timeYear": 497,
     "dailyMinutesDown": {
       "2026-11-14": 262,
-      "2026-12-31": 227,
+      "2026-12-31": 242,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -519,7 +519,7 @@
     "time": 646,
     "timeDay": 869,
     "timeWeek": 692,
-    "timeMonth": 540,
+    "timeMonth": 547,
     "timeYear": 646,
     "dailyMinutesDown": {}
   },
@@ -555,7 +555,7 @@
     "time": 418,
     "timeDay": 191,
     "timeWeek": 168,
-    "timeMonth": 290,
+    "timeMonth": 289,
     "timeYear": 418,
     "dailyMinutesDown": {}
   },
@@ -805,11 +805,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.airniugini.com.pg.ico",
     "slug": "png-air-niugini",
     "status": "up",
-    "uptime": "81.88%",
+    "uptime": "81.89%",
     "uptimeDay": "59.26%",
-    "uptimeWeek": "35.16%",
+    "uptimeWeek": "35.32%",
     "uptimeMonth": "62.99%",
-    "uptimeYear": "81.88%",
+    "uptimeYear": "81.89%",
     "time": 400,
     "timeDay": 721,
     "timeWeek": 586,
@@ -847,7 +847,7 @@
     "status": "up",
     "uptime": "88.20%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "46.29%",
+    "uptimeWeek": "46.45%",
     "uptimeMonth": "77.00%",
     "uptimeYear": "88.20%",
     "time": 1139,
